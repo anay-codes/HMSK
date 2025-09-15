@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - HealthBridge Kerala</title>
+    <link rel="stylesheet" href="loginstyle.css">
+</head>
+<body>
+    <div class="login-container">
+        <!-- Header -->
+        <div class="header">
+            <h1 class="logo">🏥 HealthBridge Kerala</h1>
+            <p class="subtitle">Safe and Easy Health Records</p>
+        </div>
+
+        <!-- Login Form -->
+        <div class="form-section">
+            <form action="/login" method="POST">
+                <!-- User Type Selection -->
+                <div class="user-type-selection">
+                    <h2 class="user-type-title">I am a:</h2>
+                    <div class="user-types">
+                        <div class="user-type">
+                            <input type="radio" id="worker" name="userType" value="worker" checked>
+                            <label for="worker">
+                                <span class="user-type-icon">👷‍♂️</span>
+                                <div class="user-type-name">Migrant Worker</div>
+                            </label>
+                        </div>
+                        <div class="user-type">
+                            <input type="radio" id="provider" name="userType" value="provider">
+                            <label for="provider">
+                                <span class="user-type-icon">👨‍⚕️</span>
+                                <div class="user-type-name">Healthcare Provider</div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Phone/Email Input -->
+                <div class="form-group">
+                    <label class="form-label" for="loginId">📱 Phone Number or Email</label>
+                    <input 
+                        type="text" 
+                        class="form-input" 
+                        id="loginId" 
+                        name="loginId"
+                        placeholder="Enter your phone number or email"
+                        required
+                        autocomplete="username"
+                    >
+                </div>
+
+                <!-- Password Input -->
+                <div class="form-group">
+                    <label class="form-label" for="password">🔒 Password</label>
+                    <input 
+                        type="password" 
+                        class="form-input" 
+                        id="password" 
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                        autocomplete="current-password"
+                    >
+                </div>
+
+                <!-- Form Options -->
+                <div class="form-options">
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember" name="remember">
+                        <label for="remember">Remember me</label>
+                    </div>
+                    <a href="/forgot-password" class="forgot-password">Forgot Password?</a>
+                </div>
+
+                <!-- Login Button -->
+                <button type="submit" class="login-button">
+                    🚀 Login to My Account
+                </button>
+            </form>
+
+            <!-- Alternative Login Methods -->
+            <div class="divider">
+                <span>Or login with</span>
+            </div>
+
+            <div class="otp-options">
+                <a href="/otp-login?method=phone" class="otp-button">
+                    📱 Phone OTP
+                </a>
+                <a href="/otp-login?method=email" class="otp-button">
+                    📧 Email OTP
+                </a>
+            </div>
+
+        <!-- Registration Section -->
+        <div class="registration-section">
+            <p class="registration-text">Don't have a HealthBridge Kerala account yet?</p>
+            <a href="/register" class="register-button">➕ Create New Account</a>
+            <p class="registration-note">
+                Registration is <strong>completely free</strong> and takes less than 2 minutes.<br>
+                Available in English and മലയാളം (Malayalam)
+            </p>
+        </div>
+    </div>
+        </div>
+
+    <!-- Link to corrected JavaScript file -->
+    <script src="loginjs.js"></script>
+
+</body>
+</html>

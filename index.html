@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthBridge Kerala - Digital Health Records for Migrant Workers</title>
+    <link rel="stylesheet" href="indexstyle.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Health Bridge Kerala</a>
+            <div class="nav-actions">
+                <div class="lang-toggle">
+                    <button class="lang-btn active" data-lang="en">English</button>
+                    <button class="lang-btn" data-lang="ml">Malyalam</button>
+                    <button class="lang-btn" data-lang="hi">Hindi</button>
+                </div>
+                <a href="login.html" class="btn btn-outline" onclick="showLoginModal()">Login</a>
+                <a href="registration.html" class="btn btn-primary" onclick="showRegistrationModal()">Register</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1 class="fade-in">Your Health, Your Rights, Our Responsibility</h1>
+            <p class="hero-subtitle fade-in">Empowering migrant workers in Kerala with accessible digital health records</p>
+            <p class="hero-description fade-in">A comprehensive digital platform that ensures quality healthcare access for all migrant workers, aligned with UN Sustainable Development Goals</p>
+            
+            <div class="cta-section slide-up">
+                <h3 class="cta-title">Join HealthBridge Kerala Today</h3>
+                <div class="cta-buttons">
+                    <button class="btn btn-large btn-white" onclick="showRegistrationModal()">
+                        <a href="registration.html">👷‍♂️ Register as Migrant Worker</a>
+                    </button>
+                    <button class="btn btn-large btn-outline-white" onclick="showLoginModal()">
+                       <a href="login.html"> 🏥 Healthcare Provider Login </a>
+                    </button>
+                </div>
+                <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">
+                    Free platform • Secure & Private • Available in Malayalam
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SDG Alignment Section -->
+    <section class="sdg-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Supporting UN Sustainable Development Goals</h2>
+                <p class="section-subtitle">Our platform directly contributes to achieving global health equity and sustainable development targets for migrant workers in Kerala</p>
+            </div>
+            
+            <div class="sdg-grid">
+                <div class="sdg-card health slide-up">
+                    <span class="sdg-icon">🎯</span>
+                    <h3>SDG 3: Good Health and Well-being</h3>
+                    <p><strong>Ensure healthy lives and promote well-being for all at all ages</strong></p>
+                    <p>We provide universal access to digital health records, preventive care information, and connection to quality healthcare services for migrant workers regardless of their background or documentation status.</p>
+                    <div class="sdg-stats">
+                        <div class="stat">
+                            <span class="stat-number">15,000+</span>
+                            <span class="stat-label">Workers Registered</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">85%</span>
+                            <span class="stat-label">Health Coverage</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sdg-card equality slide-up">
+                    <span class="sdg-icon">⚖️</span>
+                    <h3>SDG 10: Reduced Inequalities</h3>
+                    <p><strong>Reduce inequality within and among countries</strong></p>
+                    <p>Breaking down barriers to healthcare access by providing multilingual support, eliminating documentation requirements, and ensuring equal treatment for all migrant workers in Kerala's healthcare system.</p>
+                    <div class="sdg-stats">
+                        <div class="stat">
+                            <span class="stat-number">2</span>
+                            <span class="stat-label">Languages</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">78%</span>
+                            <span class="stat-label">Access Improvement</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sdg-card work slide-up">
+                    <span class="sdg-icon">🏢</span>
+                    <h3>SDG 8: Decent Work and Economic Growth</h3>
+                    <p><strong>Promote sustained, inclusive economic growth and decent work</strong></p>
+                    <p>Supporting healthy, productive workers through occupational health monitoring, workplace safety initiatives, and ensuring workers can maintain their health while contributing to Kerala's economy.</p>
+                    <div class="sdg-stats">
+                        <div class="stat">
+                            <span class="stat-number">650+</span>
+                            <span class="stat-label">Employers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">92%</span>
+                            <span class="stat-label">Workplace Coverage</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sdg-card partnership slide-up">
+                    <span class="sdg-icon">🤝</span>
+                    <h3>SDG 17: Partnerships for the Goals</h3>
+                    <p><strong>Strengthen partnerships for sustainable development</strong></p>
+                    <p>Building collaborative networks between government agencies, healthcare providers, NGOs, and employer organizations to create a comprehensive support system for migrant worker health and welfare.</p>
+                    <div class="sdg-stats">
+                        <div class="stat">
+                            <span class="stat-number">25+</span>
+                            <span class="stat-label">Healthcare Partners</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5</span>
+                            <span class="stat-label">Govt Agencies</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Preview -->
+    <section class="features-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose HealthBridge Kerala?</h2>
+                <p class="section-subtitle">Comprehensive digital health solutions designed specifically for migrant workers</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">📱</div>
+                    <h3>Mobile-First Design</h3>
+                    <p>Easy-to-use interface accessible on any smartphone, available in English and Malayalam</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Secure & Private</h3>
+                    <p>Advanced encryption protects your health data with bank-level security standards</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🏥</div>
+                    <h3>Healthcare Network</h3>
+                    <p>Connected to 25+ hospitals and clinics across Kerala for seamless care coordination</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">💊</div>
+                    <h3>Complete Records</h3>
+                    <p>Store vaccination records, prescriptions, lab reports, and medical history in one place</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <h2>Ready to Take Control of Your Health?</h2>
+            <p>Join thousands of migrant workers who are already using HealthBridge Kerala</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <button class="btn btn-large btn-white" onclick="showRegistrationModal()">Start Your Health Journey</button>
+                <button class="btn btn-large btn-outline-white" onclick="showLoginModal()">Already Have Account?</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 HealthBridge Kerala - A Government of Kerala Initiative</p>
+                <a href="tel:18001234567">24/7 Helpline: 1800-123-4567</a>
+                <a href="tel:108">Emergency: 108</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Registration Modal -->
+    <div id="registrationModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); z-index: 2000; align-items: center; justify-content: center; padding: 1rem;">
+        <div style="background: white; border-radius: 20px; padding: 2rem; max-width: 500px; width: 100%; max-height: 90vh; overflow-y: auto;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+                <h2 style="color: var(--primary-blue);">Register - HealthBridge Kerala</h2>
+                <button onclick="closeRegistrationModal()" style="background: none; border: none; font-size: 1.5rem; cursor: pointer;">&times;</button>
+            </div>
+            
+            <form id="registrationForm">
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">I am a:</label>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem;">
+                        <div class="user-type-option" data-type="worker" style="border: 2px solid #ddd; padding: 1rem; border-radius: 10px; text-align: center; cursor: pointer; transition: all 0.3s ease;">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">👷‍♂️</div>
+                            <strong>Migrant Worker</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-light); margin: 0;">Access health records</p>
+                        </div>
+                        <div class="user-type-option" data-type="provider" style="border: 2px solid #ddd; padding: 1rem; border-radius: 10px; text-align: center; cursor: pointer; transition: all 0.3s ease;">
+                            <div style="font-size: 2rem; margin-bottom: 0.5rem;">👨‍⚕️</div>
+                            <strong>Healthcare Provider</strong>
+                            <p style="font-size: 0.9rem; color: var(--text-light); margin: 0;">Manage patient care</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="margin-bottom: 1rem;">
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Full Name *</label>
+                    <input type="text" id="regName" required style="width: 100%; padding: 0.8rem; border: 2px solid #ddd; border-radius: 8px; font-size: 1rem;">
+                </div>
+                
+                <div style="margin-bottom: 1rem;">
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Phone Number *</label>
+                    <input type="tel" id="regPhone" required style="width: 100%; padding: 0.8rem; border: 2px solid #ddd; border-radius: 8px; font-size: 1rem;" placeholder="+91 XXXXXXXXXX">
+                </div>
+                
+                <div style="margin-bottom: 1rem;">
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Home State/Country *</label>
+                    <select id="regState" required style="width: 100%; padding: 0.8rem; border: 2px solid #ddd; border-radius: 8px; font-size: 1rem;">
+                        <option value="">Select your origin</option>
+                        <option value="west-bengal">West Bengal</option>
+                        <option value="odisha">Odisha</option>
+                        <option value="assam">Assam</option>
+                        <option value="bihar">Bihar</option>
+                        <option value="uttar-pradesh">Uttar Pradesh</option>
+                        <option value="bangladesh">Bangladesh</option>
+                        <option value="nepal">Nepal</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div style="margin-bottom: 1rem;">
+                    <label style="display: block; margin-bottom: 0.5rem; font-weight: 600;">Current Location in Kerala *</label>
+                    <input type="text" id="regLocation" required style="width: 100%; padding: 0.8rem; border: 2px solid #ddd; border-radius: 8px; font-size: 1rem;" placeholder="District/City where you work">
+                </div>
+                
+                <div style="margin-bottom: 1.5rem;">
+                    <label style="display: flex; align-items: center; gap: 0.5rem;">
+                        <input type="checkbox" id="agreeTerms" required>
+                        I agree to the <a href="#" style="color: var(--primary-blue);">Terms & Privacy Policy</a>
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem;"><a href="registration.html">Create My Health Account</a></button>
+            </form>
+            
+            <p style="text-align: center; margin-top: 1rem; color: var(--text-light);">
+                <a href="login.html">Already have an account?</a> 
+            </p>
+        </div>
+        <!-- For redirecting login buttons -->
+<script src="redirect.js" defer></script>
+
+<!-- For language switching -->
+<script src="lang-inline.js" defer></script>
+<!-- OR -->
+<script src="lang-redirect.js" defer></script>
+
+    </html>
